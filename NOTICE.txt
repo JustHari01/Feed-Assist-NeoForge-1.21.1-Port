@@ -1,0 +1,11 @@
+Unofficial, AI-assisted NeoForge adaptation of Feed Assist.
+Original code and design: Copyright (c) 2026 nekodon, MIT.
+Source: https://github.com/nekodon-dev/FeedAssist/tree/8131b1b477c775755404d4d2bc0d1f4d27bc4a5b
+Original release: https://modrinth.com/mod/feed-assist/version/AHAYTDZs
+Full upstream MIT license retained. Original artwork and optional client UI
+are not packaged; no legacy configuration migration. No external libraries.
+The original shared-food radius is maintained, including across fences/walls
+within loaded reach of the assist feature, never for a candidate denied by
+vanilla or NeoForge hooks. The clicked animal still uses its normal foreground
+interaction; no packet or player reach changes. Safety cap: at most 64
+secondary eligible attempts per click, including those vetoed.

@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+[[mods]]
+modId="feedassist"
+version="1.0.0-alpha.1"
+displayName="Feed Assist (Unofficial NeoForge Port)"
+authors="nekodon (original), Hari_Porter (unofficial NeoForge adaptation)"
+displayURL="https://modrinth.com/mod/feed-assist/version/AHAYTDZs"
+description="Feed nearby eligible adults with shared breeding food after successfully feeding one through normal play. Unofficial NeoForge port; native protections still apply."
+[[dependencies.feedassist]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.268]"
+ordering="NONE"
+side="BOTH"
+[[dependencies.feedassist]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
+[[mixins]]
+config="feed-assist.mixins.json"
